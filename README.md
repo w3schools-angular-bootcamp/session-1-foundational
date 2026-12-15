@@ -7,7 +7,7 @@ By the end of this session we will:
 - Explain what Angular is and what problems it solves
 - Describe how a single-page app differs from a multi-page site
 - Read a mockup as screens, components and data
-- Create, run and change an Angular project, and push it to GitHub
+- Create, run and change an Angular project
 
 ## Tools you need
 
