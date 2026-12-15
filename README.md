@@ -67,7 +67,7 @@ Click "Products"  →  JavaScript swaps the view  →  (maybe) request only prod
 ### 3. Where is the page built?
 
 - **Client-side rendering (CSR):** the server sends a nearly empty HTML file. The browser runs JavaScript, which builds the page.
-- **Server-side rendering (SSR):** the server builds the HTML first, so content appears sooner. JavaScript then makes it interactive, which is called **hydration**.
+- **Server-side rendering (SSR):** the server builds the HTML first, so content appears sooner. JavaScript then makes it interactive.
 
 Our app is a tool that people sign in to, so we use **client-side rendering**. Angular also supports SSR if a project needs it.
 
